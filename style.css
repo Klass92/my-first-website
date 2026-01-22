@@ -8,7 +8,7 @@
 
 .calculator {
 
-    border: 1px solid red;
+
     width: 232px;
     height: 321px;
     background-position: center;
@@ -18,7 +18,7 @@
 }
 
 .display {
-    border: 1px solid red;
+    
     width: 232px;
     height: 81px;
 }
@@ -76,4 +76,5 @@
     border: 0.1px solid rgba(70, 70, 71, 1);
     color: rgba(255, 255, 255, 1);
     background-color: rgba(119, 118, 119, 1);
+
 }
