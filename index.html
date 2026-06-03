@@ -1,9 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Калькулятор</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
@@ -12,26 +18,70 @@
         <section class="display"></section>
         <div class="numbers">
           <span class="buttons">
-            <button class="buttons_dark-AC">AC</button>
-            <button class="buttons_dark">+/-</button>
-            <button class="buttons_dark">%</button>
-            <button class="buttons_orange">÷</button>
-            <button class="buttons_gray">7</button>
-            <button class="buttons_gray">8</button>
-            <button class="buttons_gray">9</button>
-            <button class="buttons_orange">x</button>
-            <button class="buttons_gray">4</button>
-            <button class="buttons_gray">5</button>
-            <button class="buttons_gray">6</button>
-            <button class="buttons_orange">-</button>
-            <button class="buttons_gray">3</button>
-            <button class="buttons_gray">2</button>
-            <button class="buttons_gray">1</button>
-            <button class="buttons_orange">+</button>
-            <button class="buttons_gray-non">0</button>
-            <button class="buttons_dark">.</button>
-            <button class="buttons_orange">=</button>
+            <button
+              class="button button_background-black button_color-white"
+              value="AC"
+            >
+              AC
+            </button>
+            <button class="button button_background-black button_color-gray" value="+/-" >
+              +/-
+            </button>
+            <button class="button button_background-black button_color-gray" value="%" >
+              %
+            </button>
+            <button class="button button_background-orange button_color-white" value="/" >
+              ÷
+            </button>
+            <button class="button button_background-gray button_color-white" value="7" >
+              7
+            </button>
+            <button class="button button_background-gray button_color-white" value="8" >
+              8
+            </button>
+            <button class="button button_background-gray button_color-white" value="9">
+              9
+            </button>
+            <button class="button button_background-orange button_color-white" value="*">
+              x
+            </button>
+            <button class="button button_background-gray button_color-white" value="4">
+              4
+            </button>
+            <button class="button button_background-gray button_color-white" value="5">
+              5
+            </button>
+            <button class="button button_background-gray button_color-white" value="6">
+              6
+            </button>
+            <button class="button button_background-orange button_color-white" value="-">
+              -
+            </button>
+            <button class="button button_background-gray button_color-white" value="3">
+              3
+            </button>
+            <button class="button button_background-gray button_color-white" value="2">
+              2
+            </button>
+            <button class="button button_background-gray button_color-white" value="1">
+              1
+            </button>
+            <button class="button button_background-orange button_color-white" value="+">
+              +
+            </button>
+            <button
+              class="button button-non button_background-gray button_color-white" value="0"
+            >
+              0
+            </button>
+            <button class="button button_background-black button_color-gray" value="."> 
+              .
+            </button>
+            <button class="button button_background-orange button_color-white" value="="> 
+              =
+            </button>
           </span>
+          <script src="index.js"></script>
         </div>
       </div>
     </div>

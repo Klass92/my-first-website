@@ -1,26 +1,22 @@
-@font-face {
-    font-family: 'Inter';
-    src: url(./Inter/Inter-Italic-VariableFont_opsz\,wght.ttf);
-    font-size: 32px;
-
-
+.project {
+    font-family: "Inter", sans-serif;
 }
 
 .calculator {
-
-
     width: 232px;
     height: 321px;
-    background-position: center;
     border-radius: 6%;
     background-color: rgba(70, 70, 71, 1);
     overflow: hidden;
 }
 
 .display {
-    
     width: 232px;
     height: 81px;
+    color: white;
+    display: flex;
+    padding: 4px;
+    gap: 4px;
 }
 
 .numbers {
@@ -32,49 +28,39 @@
     display: inline-table;
 }
 
-.buttons:active {
+.button {
+    width: 58px;
+    height: 48px;
+
+    border: 0.1px solid rgba(70, 70, 71, 1);
+}
+
+.button:active {
     background-color: #d6d2d2;
 }
 
+.button_color-white {
+    color: rgba(255, 255, 255, 1);
+}
 
-.buttons_dark {
-    width: 58px;
-    height: 48px;
-    background-color: rgba(88, 88, 89, 1);
+.button_color-gray {
     color: rgba(119, 118, 119, 1);
-    border: 0.1px solid rgba(70, 70, 71, 1);
 }
 
-
-.buttons_dark-AC {
-    width: 58px;
-    height: 48px;
+.button_background-black {
     background-color: rgba(88, 88, 89, 1);
-    color: rgba(255, 255, 255, 1);
-    border: 0.1px solid rgba(70, 70, 71, 1);
 }
 
-.buttons_orange {
-    width: 58px;
-    height: 48px;
-    border: 0.1px solid rgba(70, 70, 71, 1);
-    color: rgba(255, 255, 255, 1);
+.button_background-orange {
     background-color: rgba(255, 159, 10, 1);
 }
 
-.buttons_gray {
-     width: 58px;
-    height: 48px;
+.button_background-gray {
     border: 0.1px solid rgba(70, 70, 71, 1);
-    color: rgba(255, 255, 255, 1);
     background-color: rgba(119, 118, 119, 1);
 }
 
-.buttons_gray-non {
+.button-non {
     width: 116px;
     height: 48px;
-    border: 0.1px solid rgba(70, 70, 71, 1);
-    color: rgba(255, 255, 255, 1);
-    background-color: rgba(119, 118, 119, 1);
-
 }
